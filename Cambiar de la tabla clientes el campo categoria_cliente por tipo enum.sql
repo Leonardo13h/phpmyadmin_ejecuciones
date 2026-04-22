@@ -1,0 +1,1 @@
+ALTER TABLE `clientes` CHANGE `categoria_cliente` `categoria_cliente` ENUM('Nuevo','Regular','Premium') CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL DEFAULT 'Nuevo';
